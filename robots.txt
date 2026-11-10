@@ -1,0 +1,7 @@
+# Allow Claude to read pages when a user asks it to
+User-agent: Claude-User
+Allow: /
+
+# Everyone else
+User-agent: *
+Allow: /
